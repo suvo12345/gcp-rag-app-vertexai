@@ -1,0 +1,56 @@
+# streamlit
+# google-cloud-aiplatform
+# vertexai
+
+# # Core LLM + HTTP
+
+# requests==2.31.0
+
+# # PDF + Text Processing
+
+# PyPDF2
+
+# # Vector DB
+
+# chromadb
+
+# # Data handling
+
+# numpy
+
+# # Optional logging & config
+
+# python-dotenv
+
+# # (Optional but useful for scaling later)
+
+# pydantic==2.7.1
+
+# # uvicorn
+# # fastapi
+# # langchain
+
+# UI
+streamlit==1.33.0
+
+# Google Cloud / Vertex AI
+google-cloud-aiplatform==1.60.0
+vertexai==1.60.0
+
+# Core LLM + HTTP
+requests==2.31.0
+
+# PDF + Text Processing
+PyPDF2==3.0.1
+
+# Vector DB
+chromadb==0.4.24
+
+# Data handling
+numpy==1.26.4
+
+# Env / config
+python-dotenv==1.0.1
+
+# Validation
+pydantic==2.7.1
